@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=registry.gitlab.com/thelabnyc/python:3.14@sha256:ad6b32a962efd0e27f2991f4bed4ecd84a482d00eef7d990ad1c40ddeaeeca6c
+ARG BASE_IMAGE=registry.gitlab.com/thelabnyc/python:3.14@sha256:924d9453c2b4570b9f81c9b405563e0b3c6326d109067b42dac317a4a2ace7a5
 FROM ${BASE_IMAGE}
 
 # Environment Settings
