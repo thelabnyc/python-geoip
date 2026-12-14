@@ -8,27 +8,27 @@ stages:
 
 .variants:
   py314: &py314
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14@sha256:924d9453c2b4570b9f81c9b405563e0b3c6326d109067b42dac317a4a2ace7a5"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14@sha256:795765f0777a712f90c62894c2e8483cd5203eb47aae832daee7d7728fc36f43"
     MUTABLE_TAG_NAME: "3.14"
     IMMUTABLE_TAG_NAME: "3.14.${CI_PIPELINE_IID}"
   py315: &py315
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15@sha256:e08deefd35ca47786a7055c81059aafee819f6a60f01530dec2bf1a439865b94"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15@sha256:74e40fbe531a1d275827de67b1ba4d5768c98180f0bd6cd1b060bdb16b6c99fe"
     MUTABLE_TAG_NAME: "3.15"
     IMMUTABLE_TAG_NAME: "3.15.${CI_PIPELINE_IID}"
   py314_node24: &py314_node24
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14-node24@sha256:a3fb3e64c6e04b4131a989393e8f67e38667a10b7a1216af5c847d47ead77f00"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14-node24@sha256:3abda1852dfb3a7ca433fc0ce2bde9743d90ddd29bf7f06748671aecc21722e3"
     MUTABLE_TAG_NAME: "3.14-node24"
     IMMUTABLE_TAG_NAME: "3.14.${CI_PIPELINE_IID}-node24"
   py314_node26: &py314_node26
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14-node26@sha256:7426ad008410a70e81c3008038c6c64fa65f4abf27a70048cdd5c201806f949e"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14-node26@sha256:34c62a28b735d0e06020ecc692985dcb0658edb078ba5ffd696a017a7afa2971"
     MUTABLE_TAG_NAME: "3.14-node26"
     IMMUTABLE_TAG_NAME: "3.14.${CI_PIPELINE_IID}-node26"
   py315_node24: &py315_node24
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node24@sha256:0435a80a2b9514818c4455428d3b30414e92e3720fa5511595d77575a5c19bb6"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node24@sha256:0ebbde20fe5a4805abb9d25ff46495edd1c501175bf8ad0a8b576502d3efee52"
     MUTABLE_TAG_NAME: "3.15-node24"
     IMMUTABLE_TAG_NAME: "3.15.${CI_PIPELINE_IID}-node24"
   py315_node26: &py315_node26
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node26@sha256:3a0eada5f3a2297a0501f6928ea4c658db177a8e978da8bc6eba5c35786b26b8"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node26@sha256:68f3828e5aa5bf208229f0dad7eba87e0da08cdfc37b65bc322e06876a73032d"
     MUTABLE_TAG_NAME: "3.15-node26"
     IMMUTABLE_TAG_NAME: "3.15.${CI_PIPELINE_IID}-node26"
 
