@@ -8,7 +8,7 @@ stages:
 
 .variants:
   py314: &py314
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14@sha256:795765f0777a712f90c62894c2e8483cd5203eb47aae832daee7d7728fc36f43"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14@sha256:8184067ea92596fcbf7336d037e6c1ba561fcbbfe348a3a6132b930d91d6aa3b"
     MUTABLE_TAG_NAME: "3.14"
     IMMUTABLE_TAG_NAME: "3.14.${CI_PIPELINE_IID}"
   py315: &py315
@@ -16,7 +16,7 @@ stages:
     MUTABLE_TAG_NAME: "3.15"
     IMMUTABLE_TAG_NAME: "3.15.${CI_PIPELINE_IID}"
   py314_node24: &py314_node24
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14-node24@sha256:3abda1852dfb3a7ca433fc0ce2bde9743d90ddd29bf7f06748671aecc21722e3"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.14-node24@sha256:d17a79623dd145c400939aa976fac67569dc53ed1fad6057ddacb296bc37c326"
     MUTABLE_TAG_NAME: "3.14-node24"
     IMMUTABLE_TAG_NAME: "3.14.${CI_PIPELINE_IID}-node24"
   py314_node26: &py314_node26
@@ -24,11 +24,11 @@ stages:
     MUTABLE_TAG_NAME: "3.14-node26"
     IMMUTABLE_TAG_NAME: "3.14.${CI_PIPELINE_IID}-node26"
   py315_node24: &py315_node24
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node24@sha256:0ebbde20fe5a4805abb9d25ff46495edd1c501175bf8ad0a8b576502d3efee52"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node24@sha256:56cb02d675e77f282aef662b03872e17c3a11afc3e61e703066cff80668f6ea2"
     MUTABLE_TAG_NAME: "3.15-node24"
     IMMUTABLE_TAG_NAME: "3.15.${CI_PIPELINE_IID}-node24"
   py315_node26: &py315_node26
-    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node26@sha256:68f3828e5aa5bf208229f0dad7eba87e0da08cdfc37b65bc322e06876a73032d"
+    BASE_IMAGE: "registry.gitlab.com/thelabnyc/python:3.15-node26@sha256:9b5ec5c91d9aec5a2db6755b642c0578ed07c0b8f2c9543e0f39c68f5e4585d4"
     MUTABLE_TAG_NAME: "3.15-node26"
     IMMUTABLE_TAG_NAME: "3.15.${CI_PIPELINE_IID}-node26"
 
